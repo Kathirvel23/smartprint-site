@@ -1,0 +1,20 @@
+# Smart Print site — serves from a subdirectory: https://cashoo.in/smartprint/
+# Apache (Hostinger shared hosting). GitHub Pages ignores this file.
+
+DirectoryIndex index.html
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html                 "access plus 0 seconds"
+  ExpiresByType text/css                  "access plus 7 days"
+  ExpiresByType image/svg+xml             "access plus 30 days"
+  ExpiresByType image/webp                "access plus 30 days"
+  ExpiresByType image/png                 "access plus 30 days"
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# /smartprint -> /smartprint/ is handled by mod_dir automatically.
