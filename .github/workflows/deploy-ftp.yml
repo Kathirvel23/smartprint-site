@@ -5,7 +5,8 @@ name: Deploy to cashoo.in/smartprint
 #   FTP_SERVER    ftp host from hPanel -> Files -> FTP Accounts (e.g. ftp.cashoo.in or the server IP)
 #   FTP_USERNAME  FTP account user
 #   FTP_PASSWORD  FTP account password
-# The target directory must be /public_html/smartprint/ on the hosting account.
+# FTP login lands in the cashoo.in document root (/home/u331818589/domains/cashoo.in/public_html),
+# so the target is simply /smartprint/ relative to the FTP root.
 
 on:
   push:
@@ -31,7 +32,7 @@ jobs:
           protocol: ftp
           port: 21
           local-dir: ./
-          server-dir: /public_html/smartprint/
+          server-dir: /smartprint/
           exclude: |
             **/.git*
             **/.git*/**
