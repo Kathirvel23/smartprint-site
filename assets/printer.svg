@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" role="img" aria-label="Illustration of an ID card printer with a card coming out">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c3768"/>
+      <stop offset="1" stop-color="#151b3b"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3c4a86"/>
+      <stop offset="1" stop-color="#26305c"/>
+    </linearGradient>
+    <linearGradient id="cardg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#e8f0ff"/>
+      <stop offset="1" stop-color="#cfe0ff"/>
+    </linearGradient>
+    <linearGradient id="led" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00d5ff"/>
+      <stop offset="1" stop-color="#6a3df5"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6a3df5" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#6a3df5" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#141a33" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="280" cy="392" rx="212" ry="30" fill="url(#glow)"/>
+  <ellipse cx="280" cy="392" rx="160" ry="18" fill="#141a33" opacity="0.10"/>
+
+  <!-- printer body -->
+  <g filter="url(#soft)">
+    <rect x="120" y="176" width="320" height="176" rx="24" fill="url(#body)"/>
+    <rect x="120" y="176" width="320" height="26" rx="13" fill="url(#lid)"/>
+    <rect x="140" y="196" width="280" height="6" rx="3" fill="#0e1330" opacity="0.5"/>
+  </g>
+
+  <!-- card stack on top -->
+  <g transform="rotate(-3 280 140)">
+    <rect x="196" y="112" width="168" height="70" rx="10" fill="#e9efff" opacity="0.55"/>
+    <rect x="192" y="104" width="176" height="70" rx="10" fill="#f7faff" opacity="0.85"/>
+    <rect x="188" y="96" width="184" height="70" rx="10" fill="url(#cardg)" stroke="#b9caf0"/>
+    <rect x="203" y="110" width="26" height="20" rx="4" fill="#ffb84d"/>
+    <rect x="203" y="139" width="120" height="6" rx="3" fill="#9fb3dd"/>
+    <rect x="203" y="151" width="84" height="6" rx="3" fill="#c3d2ee"/>
+  </g>
+
+  <!-- output slot -->
+  <rect x="168" y="232" width="224" height="16" rx="8" fill="#0c1129"/>
+  <rect x="176" y="236" width="208" height="3" rx="1.5" fill="url(#led)" opacity="0.9"/>
+
+  <!-- card coming out -->
+  <g transform="rotate(-6 280 276)">
+    <rect x="196" y="244" width="168" height="106" rx="9" fill="url(#cardg)" stroke="#b9caf0"/>
+    <rect x="212" y="262" width="32" height="24" rx="4" fill="#ffb84d"/>
+    <circle cx="332" cy="274" r="11" fill="#dbe7ff"/>
+    <path d="M332 269a4.4 4.4 0 1 1 0 8.8a4.4 4.4 0 0 1 0-8.8Zm-8 15c1.6-3.6 4.6-5.4 8-5.4s6.4 1.8 8 5.4" fill="#9fb3dd"/>
+    <rect x="212" y="298" width="96" height="8" rx="4" fill="#8fa6d6"/>
+    <rect x="212" y="312" width="64" height="6" rx="3" fill="#bcccea"/>
+    <rect x="212" y="328" width="140" height="5" rx="2.5" fill="#d8e3f7"/>
+  </g>
+
+  <!-- front panel -->
+  <rect x="148" y="286" width="120" height="42" rx="10" fill="#1e2650"/>
+  <circle cx="170" cy="307" r="4" fill="#16d39a"/>
+  <rect x="182" y="303" width="62" height="8" rx="4" fill="#3559ff" opacity="0.7"/>
+  <circle cx="352" cy="307" r="15" fill="#ffb84d"/>
+  <circle cx="352" cy="307" r="7" fill="#ffe2ae"/>
+  <rect x="148" y="334" width="264" height="4" rx="2" fill="#0c1129" opacity="0.6"/>
+
+  <!-- feet -->
+  <rect x="150" y="350" width="34" height="12" rx="6" fill="#0f1430"/>
+  <rect x="376" y="350" width="34" height="12" rx="6" fill="#0f1430"/>
+
+  <!-- ambient sparkles -->
+  <circle cx="100" cy="120" r="5" fill="#00c2ff" opacity="0.55"/>
+  <circle cx="470" cy="96" r="7" fill="#ff8a3d" opacity="0.5"/>
+  <circle cx="486" cy="212" r="4" fill="#7c3aed" opacity="0.5"/>
+</svg>
