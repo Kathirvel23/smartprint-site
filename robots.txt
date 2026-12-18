@@ -1,0 +1,20 @@
+# robots.txt for the Smart Print website
+# https://cashoo.in/smartprint/
+
+User-agent: *
+Allow: /
+
+# Search engine crawlers and image bots
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+Sitemap: https://cashoo.in/smartprint/sitemap.xml
