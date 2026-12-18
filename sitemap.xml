@@ -3,8 +3,8 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://cashoo.in/smartprint/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://cashoo.in/smartprint/assets/ui-crop.webp</image:loc>
@@ -17,8 +17,28 @@
       <image:caption>Smart Print Studio home screen: A4 front &amp; back, bulk xerox, ID card / Aadhaar, PVC / ATM card, passport size photo, many files.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://cashoo.in/smartprint/assets/og-image.png</image:loc>
+      <image:loc>https://cashoo.in/smartprint/assets/og-image.jpg</image:loc>
       <image:title>Smart Print &amp; Smart Print Studio — ₹499 and ₹999 per year</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cashoo.in/smartprint/smart-print/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cashoo.in/smartprint/assets/ui-crop.webp</image:loc>
+      <image:title>Smart Print — crop editor at 85.60 × 53.98 mm</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cashoo.in/smartprint/smart-print-studio/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cashoo.in/smartprint/assets/ui-studio.webp</image:loc>
+      <image:title>Smart Print Studio — full print shop home screen</image:title>
     </image:image>
   </url>
 </urlset>

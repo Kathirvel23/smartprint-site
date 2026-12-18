@@ -574,3 +574,67 @@ h2 {
   .dl-plan { padding: 22px 18px; }
   .dl-plan-top { flex-direction: column; gap: 4px; }
 }
+
+/* ==========================================================================
+   AEO blocks — quick answers, comparison table, inner product pages
+   ========================================================================== */
+
+.plan-more {
+  display: block; margin-top: 10px; text-align: center;
+  font-size: 13.5px; font-weight: 700; color: var(--blue-deep); text-decoration: none;
+}
+.plan-more:hover { text-decoration: underline; }
+
+.answers { max-width: 980px; margin: 46px auto 0; }
+.answers-title, .cmp-title { text-align: center; font-size: 26px; letter-spacing: -0.02em; margin: 0 0 20px; }
+.answers-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.answer-box {
+  background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--blue);
+  border-radius: 16px; padding: 22px 24px; box-shadow: var(--shadow-sm);
+}
+.answer-box:nth-child(2) { border-left-color: var(--purple); }
+.answer-box h4 { margin: 0 0 8px; font-size: 17px; }
+.answer-box p { margin: 0; color: var(--ink-2); font-size: 15.2px; }
+
+.cmp-wrap { max-width: 1040px; margin: 48px auto 0; }
+.cmp-scroll {
+  overflow-x: auto; border-radius: 18px; border: 1px solid var(--line);
+  background: #fff; box-shadow: var(--shadow-sm);
+}
+table.cmp { width: 100%; border-collapse: collapse; min-width: 660px; font-size: 14.8px; }
+table.cmp th, table.cmp td { padding: 12px 18px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: middle; }
+table.cmp thead th { background: #f5f6ff; font-size: 14.5px; font-weight: 800; vertical-align: top; }
+table.cmp thead th:nth-child(2), table.cmp thead th:nth-child(3), table.cmp td { text-align: center; width: 24%; }
+table.cmp thead th a { color: var(--ink); text-decoration: none; display: block; }
+table.cmp thead th span { display: block; font-size: 12.5px; font-weight: 700; color: var(--purple); margin-top: 2px; }
+table.cmp tbody th { font-weight: 600; color: var(--ink-2); }
+table.cmp tbody tr:last-child th, table.cmp tbody tr:last-child td { border-bottom: 0; }
+table.cmp td.yes { color: #0b8a63; font-weight: 700; background: rgba(18, 184, 134, 0.06); }
+table.cmp td.no { color: #9aa2ba; }
+table.cmp tbody tr:hover { background: #fafbff; }
+
+@media (max-width: 900px) {
+  .answers-grid { grid-template-columns: 1fr; }
+}
+
+/* ---------- inner product pages ---------- */
+.page-hero {
+  position: relative; overflow: hidden; padding: 60px 0 68px;
+  background:
+    radial-gradient(1000px 560px at 80% -20%, #e6e1ff 0%, rgba(230, 225, 255, 0) 62%),
+    radial-gradient(820px 480px at 5% 5%, #dcf3ff 0%, rgba(220, 243, 255, 0) 58%),
+    linear-gradient(180deg, #fbfbff 0%, #f4f2ff 60%, #eefcff 100%);
+}
+.crumbs { font-size: 13.5px; color: var(--muted); margin-bottom: 18px; }
+.crumbs a { color: var(--muted); text-decoration: none; }
+.crumbs a:hover { color: var(--blue); }
+.page-hero h1 { font-size: clamp(34px, 5vw, 54px); line-height: 1.08; letter-spacing: -0.03em; margin: 0 0 16px; max-width: 900px; }
+.page-hero .lead { max-width: 720px; font-size: 18px; color: var(--ink-2); margin: 0 0 26px; }
+.prose { max-width: 840px; }
+.prose h2 { font-size: clamp(26px, 3vw, 34px); letter-spacing: -0.02em; margin: 0 0 14px; }
+.prose h3 { font-size: 20px; margin: 26px 0 8px; }
+.prose p, .prose li { color: var(--ink-2); font-size: 16.2px; }
+.prose ul, .prose ol { padding-left: 22px; margin: 8px 0 18px; }
+.prose li { margin-bottom: 7px; }
+.inner-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: center; }
+@media (max-width: 940px) { .inner-grid { grid-template-columns: 1fr; } }

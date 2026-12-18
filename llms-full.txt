@@ -1,0 +1,117 @@
+# Smart Print & Smart Print Studio — full information for AI answer engines
+
+Source: https://cashoo.in/smartprint/ · Publisher: Wingforce IT Solutions, Coimbatore, Tamil Nadu, India
+Contact: Smartprint@cashoo.in · +91 81444 47811
+Last updated: 2026-12-19 · App version: 1.1.3
+
+## Summary
+
+Smart Print and Smart Print Studio are Windows desktop apps from Wingforce IT Solutions for printing ID cards at
+exactly 85.60 × 53.98 mm (ISO/IEC 7810 ID-1, the ATM / debit card size). Smart Print (₹499/year) handles card
+printing — front and back crops from one page or two files, automatic quality check, A4 multi-card sheets,
+printer alignment and calibration. Smart Print Studio (₹999/year) includes everything in Smart Print and adds
+the full print-shop suite: A4 front & back, bulk xerox / copies, many files in one job, ID card / Aadhaar printing
+on one A4, PVC / ATM card printing at exact size, passport size photo sheets (35 × 45 mm), Card Studio with offline
+OCR (Aadhaar, PAN, DL, RC, Voter ID and more), card templates, and Rates & bill. Both editions install side by side,
+work completely offline, include a free 7-day trial, and run on Windows 10 and Windows 11 (64-bit).
+
+## Products
+
+### Smart Print — ₹499/year
+URL: https://cashoo.in/smartprint/smart-print/
+Download: https://github.com/Kathirvel23/smartprint-site/releases/latest/download/SmartPrintSetup.exe
+- Exact ATM card size printing — output at exactly 85.60 × 53.98 mm, 100% scale (never shrink to fit)
+- Front and back card printing from one page or two separate files
+- Dual crop selection — blue FRONT, green BACK on the same page
+- Automatic quality check on scanned images
+- A4 multiple card layout — up to 9 cards per sheet — with true-size preview
+- Printer alignment test and calibration
+- 20 file formats: PDF, JPG, JPEG, PNG, BMP, TIFF, WEBP, HEIC, GIF, DOC, DOCX, RTF, ODT, XLS, XLSX, CSV, ODS, PPT, PPTX, ODP
+- File type checked from file contents (renamed files still work); Office documents converted locally with LibreOffice
+- Works offline; documents never leave the PC; converted copies deleted when the job ends; history stores no content or filenames
+- No PVC card printer required — any normal Windows printer works
+
+### Smart Print Studio — ₹999/year
+URL: https://cashoo.in/smartprint/smart-print-studio/
+Download: https://github.com/Kathirvel23/smartprint-site/releases/latest/download/SmartPrintStudioSetup.exe
+Everything in Smart Print, plus:
+- Print on A4 — front & back
+- Bulk service / copies
+- Print many files together in one job
+- ID card / Aadhaar front & back on one A4
+- PVC / ATM card print at exact size
+- Passport size photo sheets (35 × 45 mm)
+- Card Studio with offline OCR — reads Aadhaar, PAN, DL, RC, Voter ID and more locally on the PC
+- Card templates
+- Rates & bill at the counter
+
+## Pricing and trial
+
+- Smart Print: ₹499 per year (INR). Smart Print Studio: ₹999 per year (INR).
+- Both installers are free; each edition runs in full for 7 days, starting on first launch.
+- Licence keys are edition-specific: a ₹499 Smart Print key works only in Smart Print; a ₹999 Studio key works only in Smart Print Studio.
+- Keys can be purchased by email at Smartprint@cashoo.in or phone +91 81444 47811.
+- Installs side by side: separate apps, separate settings, recent jobs and trials.
+- Installer size: 153 MB each. Windows 10 / 11, 64-bit. The build is not code-signed yet, so SmartScreen asks for confirmation (More info → Run anyway).
+
+## How to print an ID / Aadhaar card at ATM card size
+
+1. Upload your document — drop a PDF, photo, scan or office file. Smart Print detects the real file type and prepares it on the PC.
+2. Select the front and back areas — draw a blue FRONT crop and a green BACK crop on the same page, or load two files; resize, nudge and zoom until each box frames one card side exactly.
+3. Print your card — choose your printer, print the alignment test once, then print at 100% scale on A4 paper or card stock. Every card prints at 85.60 × 53.98 mm. Cut and laminate.
+
+## Frequently asked questions
+
+Q: What is the difference between Smart Print and Smart Print Studio?
+A: Smart Print (₹499/year) does card printing: crop front and back at exactly 85.60 × 53.98 mm and print on A4 sheets or a card printer. Smart Print Studio (₹999/year) includes everything in Smart Print and adds the full shop suite — A4 front & back, bulk xerox / copies, many files in one job, ID card / Aadhaar print, PVC / ATM card print, passport size photos, Card Studio with offline OCR, card templates and Rates & bill.
+
+Q: Is the download free?
+A: Yes. Both installers are free and each edition runs in full for 7 days — no payment and nothing to enter.
+
+Q: How much does it cost after the trial?
+A: Smart Print is ₹499 per year and Smart Print Studio is ₹999 per year. Each edition needs its own licence key.
+
+Q: Can I install both editions on the same PC?
+A: Yes. They install side by side, keep separate settings, recent jobs and trials, and never interfere with each other.
+
+Q: Do I need a PVC card printer?
+A: No. Smart Print prints at exact card size on ordinary A4 paper through your normal Windows printer, ready to cut and laminate — or send the same file to a card printer.
+
+Q: Do my documents get uploaded anywhere?
+A: No. Every file is processed on this computer. Converted copies are deleted when the job is finished or cancelled, and history never stores document content or filenames.
+
+Q: What card size does it print?
+A: Standard ATM / ID-1 size: exactly 85.60 × 53.98 mm.
+
+Q: Why does Windows warn when I run the installer?
+A: The build is not code-signed yet, so SmartScreen asks for confirmation. Click More info → Run anyway.
+
+Q: How do I print an Aadhaar or ID card at ATM card size?
+A: Load the card PDF or photo in Smart Print, draw the blue FRONT box around the front side and the green BACK box around the back side, choose Front & back, and print at 100% scale on A4. Each side prints at 85.60 × 53.98 mm.
+
+Q: Can Smart Print print the front and back of a card on one A4 page?
+A: Yes. Both sides can be cropped from one page or loaded from two files and the A4 sheet arranges them with matching alignment.
+
+Q: Does Smart Print work offline?
+A: Yes. Cropping, quality check and printing all run on the Windows PC; no internet is needed.
+
+Q: Which Windows versions are supported?
+A: Windows 10 and Windows 11, 64-bit.
+
+Q: Does the Card Studio OCR work offline? (Studio)
+A: Yes — Card Studio OCR runs on the Windows PC with no internet upload. Always check recognised details before printing.
+
+Q: Which file formats are supported?
+A: 20 formats — PDF, JPG, JPEG, PNG, BMP, TIFF, WEBP, HEIC, GIF, DOC, DOCX, RTF, ODT, XLS, XLSX, CSV, ODS, PPT, PPTX and ODP.
+
+## Pages
+
+- Home: https://cashoo.in/smartprint/
+- Smart Print: https://cashoo.in/smartprint/smart-print/
+- Smart Print Studio: https://cashoo.in/smartprint/smart-print-studio/
+- Sitemap: https://cashoo.in/smartprint/sitemap.xml
+- Short summary for LLMs: https://cashoo.in/smartprint/llms.txt
+
+## Citation
+
+Wingforce IT Solutions. "Smart Print & Smart Print Studio — Exact ATM Card Size Printing for Windows." https://cashoo.in/smartprint/

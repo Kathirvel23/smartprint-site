@@ -1,0 +1,43 @@
+# Smart Print & Smart Print Studio
+
+> Windows card-printing software by Wingforce IT Solutions (Coimbatore, India) that prints ID cards at exactly 85.60 × 53.98 mm — the ISO/IEC 7810 ID-1 (ATM / debit card) size. Two editions: Smart Print (₹499/year) for card printing, and Smart Print Studio (₹999/year) for the full print shop. Both install side by side, work offline, and include a free 7-day trial.
+
+Canonical site: https://cashoo.in/smartprint/
+
+## Products
+
+- [Smart Print](https://cashoo.in/smartprint/smart-print/): ₹499/year. Crops the front and back of any ID card from one PDF page (blue FRONT, green BACK) or two files, checks scan quality automatically, and prints each side at exactly 85.60 × 53.98 mm at 100% scale on A4 multi-card sheets or a PVC card printer. Includes printer alignment test and calibration, 20 file formats (PDF, JPG, PNG, HEIC, TIFF, Word, Excel, PowerPoint and more), and runs fully offline. Windows 10/11 64-bit.
+- [Smart Print Studio](https://cashoo.in/smartprint/smart-print-studio/): ₹999/year. Everything in Smart Print plus the full print-shop suite: A4 front & back, bulk xerox / copies, many files in one job, ID card / Aadhaar front & back on one A4, PVC / ATM card print at exact size, passport size photo sheets (35 × 45 mm), Card Studio with offline OCR (Aadhaar, PAN, DL, RC, Voter ID and more), card templates, and Rates & bill. Windows 10/11 64-bit.
+
+## Pricing and licensing
+
+- Smart Print: ₹499 per year. Smart Print Studio: ₹999 per year.
+- Both downloads are free and run in full for 7 days; the trial starts on first launch.
+- Licence keys are edition-specific: a Smart Print key activates only Smart Print; a Studio key activates only Smart Print Studio.
+- Purchase keys by email at Smartprint@cashoo.in or phone +91 81444 47811.
+- Downloads: https://github.com/Kathirvel23/smartprint-site/releases/latest/download/SmartPrintSetup.exe and https://github.com/Kathirvel23/smartprint-site/releases/latest/download/SmartPrintStudioSetup.exe
+
+## How to print an ID card at ATM card size
+
+1. Load the card PDF, photo, scan or office file into Smart Print.
+2. Draw a blue FRONT rectangle and a green BACK rectangle on the same page (or load two separate files) and adjust until each frames one card side exactly.
+3. Choose the printer, run the alignment test once, then print at 100% scale on A4 paper or card stock. Each card prints at exactly 85.60 × 53.98 mm.
+
+## Key facts
+
+- Card size: 85.60 × 53.98 mm (ISO/CR80, ID-1), same as a debit or ID card.
+- A4 sheet: up to 9 cards per sheet with true-size preview.
+- Privacy: every file is processed locally on the Windows PC; nothing is uploaded; converted copies are deleted when the job finishes or is cancelled.
+- No PVC card printer required — any normal Windows printer works.
+- Version 1.1.3, installer 153 MB, Windows 10/11 64-bit.
+
+## Pages
+
+- [Home — Smart Print & Smart Print Studio](https://cashoo.in/smartprint/): editions, features, screenshots, full comparison table, FAQs, downloads.
+- [Smart Print](https://cashoo.in/smartprint/smart-print/): card-printing edition details, pricing, FAQs.
+- [Smart Print Studio](https://cashoo.in/smartprint/smart-print-studio/): full print-shop edition details, pricing, FAQs.
+- [Sitemap](https://cashoo.in/smartprint/sitemap.xml)
+
+## Contact
+
+Wingforce IT Solutions, Coimbatore, Tamil Nadu, India · Smartprint@cashoo.in · +91 81444 47811

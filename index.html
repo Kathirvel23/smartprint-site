@@ -15,12 +15,13 @@
 <link rel="alternate" hreflang="x-default" href="https://cashoo.in/smartprint/" />
 <link rel="sitemap" type="application/xml" title="Sitemap" href="https://cashoo.in/smartprint/sitemap.xml" />
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+<link rel="icon" href="assets/favicon-48.png" type="image/png" sizes="48x48" />
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
 <link rel="preload" as="image" href="assets/ui-crop.webp" type="image/webp" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css?v=1.1.4" />
+<link rel="stylesheet" href="styles.css?v=1.1.5" />
 
 <!-- Open Graph (WhatsApp, Facebook, LinkedIn) -->
 <meta property="og:type" content="website" />
@@ -29,9 +30,9 @@
 <meta property="og:title" content="Smart Print &amp; Smart Print Studio — Exact ATM Card Size Printing for Windows" />
 <meta property="og:description" content="Print ID cards at exactly 85.60 × 53.98 mm. Two Windows editions — Smart Print ₹499/year, Smart Print Studio ₹999/year. Free 7-day trial, works offline." />
 <meta property="og:url" content="https://cashoo.in/smartprint/" />
-<meta property="og:image" content="https://cashoo.in/smartprint/assets/og-image.png" />
-<meta property="og:image:secure_url" content="https://cashoo.in/smartprint/assets/og-image.png" />
-<meta property="og:image:type" content="image/png" />
+<meta property="og:image" content="https://cashoo.in/smartprint/assets/og-image.jpg" />
+<meta property="og:image:secure_url" content="https://cashoo.in/smartprint/assets/og-image.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="Smart Print and Smart Print Studio — print ID cards at exact ATM card size, ₹499 and ₹999 per year" />
@@ -40,7 +41,8 @@
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Smart Print &amp; Smart Print Studio — Exact ATM Card Size Printing for Windows" />
 <meta name="twitter:description" content="Print ID cards at exactly 85.60 × 53.98 mm. Smart Print ₹499/year, Smart Print Studio ₹999/year. Free 7-day trial." />
-<meta name="twitter:image" content="https://cashoo.in/smartprint/assets/og-image.png" />
+<meta name="twitter:image" content="https://cashoo.in/smartprint/assets/og-image.jpg" />
+<meta name="twitter:image:src" content="https://cashoo.in/smartprint/assets/og-image.jpg" />
 <meta name="twitter:image:alt" content="Smart Print and Smart Print Studio — print ID cards at exact ATM card size" />
 <script type="application/ld+json">
 {
@@ -79,6 +81,8 @@
       "name": "Smart Print & Smart Print Studio — Exact ATM Card Size Printing for Windows",
       "description": "Print ID cards at exactly 85.60 × 53.98 mm. Two Windows editions — Smart Print ₹499/year and Smart Print Studio ₹999/year — both with a free 7-day trial.",
       "inLanguage": "en-IN",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-19",
       "isPartOf": { "@id": "https://cashoo.in/smartprint/#website" },
       "about": [
         { "@id": "https://cashoo.in/smartprint/#smartprint" },
@@ -224,6 +228,69 @@
             "@type": "Answer",
             "text": "The build is not code-signed yet, so SmartScreen asks for confirmation. Click More info → Run anyway."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I print an Aadhaar or ID card at ATM card size?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open Smart Print, load the card PDF or photo, draw the blue FRONT box around the front side and the green BACK box around the back side, choose Front & back, and print at 100% scale on A4. Each side prints at exactly 85.60 × 53.98 mm — cut along the crop marks and laminate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Smart Print print the front and back of a card on one A4 page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Both sides can be cropped from one page or loaded from two separate files, and the A4 sheet arranges them with matching alignment — the front and its back sit together, so the sheet is easy to cut and pair."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Smart Print work offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Cropping, quality check and printing all run on your Windows PC. No internet connection is needed, and your documents are never uploaded to any server."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Windows versions does it support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Smart Print runs on Windows 10 and Windows 11, 64-bit. The installer is 153 MB and works with any printer using the normal Windows print driver — a PVC card printer is optional."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://cashoo.in/smartprint/#howto",
+      "name": "How to print an ID card at ATM card size (85.60 × 53.98 mm) in Smart Print",
+      "description": "Print the front and back of any ID card, Aadhaar card or PVC card design at exact ATM card size on Windows with Smart Print.",
+      "totalTime": "PT2M",
+      "tool": [
+        { "@type": "HowToTool", "name": "Smart Print for Windows" },
+        { "@type": "HowToTool", "name": "Any Windows printer (A4 paper or PVC card printer)" }
+      ],
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Upload your document",
+          "text": "Drop a PDF, photo, scan or office file into Smart Print. It reads the real file type and prepares it on your PC."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Select front and back areas",
+          "text": "Draw a blue FRONT crop and a green BACK crop on the same page, or load two separate files. Resize, nudge and zoom until each box frames one card side exactly."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Print your card",
+          "text": "Choose your printer, run the alignment test once, then print at 100% scale on A4 or card stock. Every card prints at exactly 85.60 × 53.98 mm."
         }
       ]
     },
@@ -343,6 +410,7 @@
             <li>Printer alignment test &amp; calibration</li>
           </ul>
           <a class="btn btn-ghost plan-btn" href="https://github.com/Kathirvel23/smartprint-site/releases/latest/download/SmartPrintSetup.exe" download>Download Smart Print</a>
+          <a class="plan-more" href="smart-print/">Full Smart Print details &amp; FAQ →</a>
           <p class="plan-note">7-day free trial · 153 MB · Windows 10 / 11 (64-bit)</p>
         </article>
 
@@ -363,6 +431,7 @@
             <li>Card templates and Rates &amp; bill at the counter</li>
           </ul>
           <a class="btn btn-primary plan-btn" href="https://github.com/Kathirvel23/smartprint-site/releases/latest/download/SmartPrintStudioSetup.exe" download>Download Smart Print Studio</a>
+          <a class="plan-more" href="smart-print-studio/">Full Smart Print Studio details &amp; FAQ →</a>
           <p class="plan-note">7-day free trial · 153 MB · Windows 10 / 11 (64-bit)</p>
         </article>
       </div>
@@ -371,6 +440,54 @@
         Licence keys are edition-specific: a ₹499 key activates only Smart Print, a ₹999 key activates only Smart Print Studio.
         Try either edition free for 7 days, then activate with the key for that edition.
       </p>
+
+      <div class="answers" id="quick-answers">
+        <h3 class="answers-title">Quick answers</h3>
+        <div class="answers-grid">
+          <div class="answer-box">
+            <h4>What is Smart Print?</h4>
+            <p>Smart Print is a Windows card-printing app that crops the front and back of an ID card from a PDF, photo or scan and prints each side at exactly <strong>85.60 × 53.98 mm</strong> — the standard ATM / ID-1 card size. It costs <strong>₹499 per year</strong> and starts with a free 7-day trial.</p>
+          </div>
+          <div class="answer-box">
+            <h4>What is Smart Print Studio?</h4>
+            <p>Smart Print Studio is the full print-shop edition. It includes everything in Smart Print and adds A4 front &amp; back, bulk xerox, ID / Aadhaar cards, PVC card printing, passport size photos, many-files jobs, Card Studio with offline OCR, templates and Rates &amp; bill. It costs <strong>₹999 per year</strong> and starts with a free 7-day trial.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="cmp-wrap">
+        <h3 class="cmp-title" id="compare">Smart Print vs Smart Print Studio — full comparison</h3>
+        <div class="cmp-scroll">
+          <table class="cmp">
+            <thead>
+              <tr>
+                <th scope="col">Feature</th>
+                <th scope="col"><a href="smart-print/">Smart Print</a><span>₹499 / year</span></th>
+                <th scope="col"><a href="smart-print-studio/">Smart Print Studio</a><span>₹999 / year</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Exact card size — 85.60 × 53.98 mm</th><td class="yes">Included</td><td class="yes">Included</td></tr>
+              <tr><th scope="row">Front &amp; back card printing</th><td class="yes">Included</td><td class="yes">Included</td></tr>
+              <tr><th scope="row">Two separate files for front and back</th><td class="yes">Included</td><td class="yes">Included</td></tr>
+              <tr><th scope="row">Dual crop — blue FRONT, green BACK on one page</th><td class="yes">Included</td><td class="yes">Included</td></tr>
+              <tr><th scope="row">Automatic quality check on scanned images</th><td class="yes">Included</td><td class="yes">Included</td></tr>
+              <tr><th scope="row">A4 multi-card sheet &amp; true-size preview</th><td class="yes">Included</td><td class="yes">Included</td></tr>
+              <tr><th scope="row">Printer alignment test &amp; calibration</th><td class="yes">Included</td><td class="yes">Included</td></tr>
+              <tr><th scope="row">A4 front &amp; back printing</th><td class="no">—</td><td class="yes">Included</td></tr>
+              <tr><th scope="row">Bulk xerox / copies</th><td class="no">—</td><td class="yes">Included</td></tr>
+              <tr><th scope="row">Print many files in one job</th><td class="no">—</td><td class="yes">Included</td></tr>
+              <tr><th scope="row">ID card / Aadhaar front &amp; back on one A4</th><td class="no">—</td><td class="yes">Included</td></tr>
+              <tr><th scope="row">PVC / ATM card printing at exact size</th><td class="no">—</td><td class="yes">Included</td></tr>
+              <tr><th scope="row">Passport size photo sheets (35 × 45 mm)</th><td class="no">—</td><td class="yes">Included</td></tr>
+              <tr><th scope="row">Card Studio with offline OCR (Aadhaar, PAN, DL, RC, Voter ID)</th><td class="no">—</td><td class="yes">Included</td></tr>
+              <tr><th scope="row">Card templates and Rates &amp; bill</th><td class="no">—</td><td class="yes">Included</td></tr>
+              <tr><th scope="row">Free 7-day trial · Windows 10 / 11 (64-bit)</th><td class="yes">Included</td><td class="yes">Included</td></tr>
+              <tr><th scope="row">Installs side by side with the other edition</th><td class="yes">Included</td><td class="yes">Included</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -678,6 +795,22 @@
         <summary>Why does Windows warn when I run the installer?</summary>
         <p>The build is not code-signed yet, so SmartScreen asks for confirmation. Click <em>More info</em> → <em>Run anyway</em>.</p>
       </details>
+      <details>
+        <summary>How do I print an Aadhaar or ID card at ATM card size?</summary>
+        <p>Open Smart Print, load the card PDF or photo, draw the blue <strong>FRONT</strong> box around the front side and the green <strong>BACK</strong> box around the back side, choose Front &amp; back, and print at 100% scale on A4. Each side prints at exactly 85.60 × 53.98 mm — cut along the crop marks and laminate.</p>
+      </details>
+      <details>
+        <summary>Can Smart Print print the front and back of a card on one A4 page?</summary>
+        <p>Yes. Both sides can be cropped from one page or loaded from two separate files, and the A4 sheet arranges them with matching alignment — the front and its back sit together, so the sheet is easy to cut and pair.</p>
+      </details>
+      <details>
+        <summary>Does Smart Print work offline?</summary>
+        <p>Yes. Cropping, quality check and printing all run on your Windows PC. No internet connection is needed, and your documents are never uploaded to any server.</p>
+      </details>
+      <details>
+        <summary>Which Windows versions does it support?</summary>
+        <p>Smart Print runs on Windows 10 and Windows 11, 64-bit. The installer is 153 MB and works with any printer using the normal Windows print driver — a PVC card printer is optional.</p>
+      </details>
     </div>
   </section>
 
@@ -695,6 +828,8 @@
 
     <div class="foot-col">
       <h4>Products</h4>
+      <a href="smart-print/">Smart Print — full details</a>
+      <a href="smart-print-studio/">Smart Print Studio — full details</a>
       <a href="#editions">Editions &amp; pricing</a>
       <a href="#features">Features</a>
       <a href="#showcase">Screenshots</a>
