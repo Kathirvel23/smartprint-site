@@ -39,7 +39,7 @@ body {
   overflow-x: hidden;
 }
 
-img { display: block; max-width: 100%; }
+img { display: block; max-width: 100%; height: auto; }
 a { color: var(--blue); }
 .wrap { width: min(1180px, 92vw); margin: 0 auto; }
 .grad {
